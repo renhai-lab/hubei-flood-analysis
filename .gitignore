@@ -1,0 +1,46 @@
+# ============================
+# 大文件 / 数据文件（不进 git）
+# ============================
+
+# SRTM DEM 原始数据（在 ~/temp/hubei-flood-srtm/）
+data/dem/srtm_tiles/
+data/dem/*.tif
+data/dem/*.hgt
+data/dem/*.zip
+
+# 新闻照片（版权原因，不进 git）
+data/news_photos/*.jpg
+data/news_photos/*.jpeg
+data/news_photos/*.png
+!data/news_photos/README.md
+
+# 生成的图表（可在本地重新生成）
+output/figures/*.png
+output/maps/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 临时文件
+*.tmp
+*.swp
+*~
+.DS_Store
+.env
+
+
+# ============================
+# 保留进 git 的内容
+# ============================
+# src/          — 脚本代码
+# README.md     — 项目说明
+# scripts/      — 工具脚本
+# data/dem/*.md — 数据说明文档
+
+# 临时 / 测试文件
+temp/
+test_imports.py
+.env
